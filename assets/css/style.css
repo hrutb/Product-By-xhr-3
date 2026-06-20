@@ -1,0 +1,24 @@
+
+.card{ 
+   height: 500px;
+}
+.card-body img{ 
+    height: 100%;
+    width: 100%;
+}   
+
+.spinner{ 
+         background-color: rgba(255,255,255,0.66);
+         position: fixed;
+         top: 0;
+         left: 0;
+         height: 100%;
+         width: 100%;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         background-color: rgba(255,255,255,0.8);
+
+} 
+
+
